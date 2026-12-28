@@ -89,3 +89,17 @@ Backend health check: http://localhost:5000/api/health
 - [x] Vite proxy configured
 - [x] Frontend-backend connection tested
 - [x] GitHub repository setup
+
+## Environment Variables
+
+Create a `.env` file inside the server folder.
+
+Copy the configuration from `.env.example`:
+
+PORT=5000
+
+| Variable | Description | Default |
+|---|---|---|
+| PORT | Port on which the Express server runs | 5000 |
+
+Never commit your actual `.env` file to GitHub.

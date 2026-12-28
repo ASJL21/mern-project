@@ -5,6 +5,7 @@ server/node_modules/
 .env
 .env.*
 !.env.example
+server/.env
 
 client/dist/
 
